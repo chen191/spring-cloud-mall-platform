@@ -1,0 +1,6 @@
+server:
+  port: 8081
+
+services:
+  stock-url: http://localhost:8082
+  broker-url: http://localhost:8083
